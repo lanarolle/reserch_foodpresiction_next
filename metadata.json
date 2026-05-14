@@ -1,0 +1,6 @@
+{
+  "name": "LankaPrice AI",
+  "description": "ML-powered dashboard for predicting food prices in Sri Lanka using economic and weather factors.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}

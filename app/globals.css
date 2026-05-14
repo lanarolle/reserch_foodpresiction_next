@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-[#F9F8F4] text-stone-800 font-sans antialiased selection:bg-[#C5A059]/30;
+  }
+}
+
+@layer components {
+  .nav-item {
+    @apply flex items-center gap-3 px-4 py-3 rounded-xl transition-all duration-200 text-stone-500 font-medium hover:bg-white hover:text-stone-900;
+  }
+  
+  .nav-item-active {
+    @apply flex items-center gap-3 px-4 py-3 rounded-xl bg-white text-stone-900 border border-stone-100 shadow-sm font-semibold;
+  }
+}
+
+/* Recharts overrides */
+.recharts-cartesian-grid-horizontal line,
+.recharts-cartesian-grid-vertical line {
+  stroke-opacity: 0.1;
+}
+
+.recharts-tooltip-cursor {
+  stroke: #C5A059;
+  stroke-dasharray: 4 4;
+}
